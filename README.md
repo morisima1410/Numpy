@@ -36,15 +36,7 @@ NumPy (Numerical Python) is a powerful Python library used for numerical calcula
 ```text
 NumPy/
 │
-├── 01_introduction.py
-├── 02_array_creation.py
-├── 03_array_indexing.py
-├── 04_array_slicing.py
-├── 05_array_properties.py
-├── 06_array_reshape.py
-├── 07_math_operations.py
-├── 08_statistical_functions.py
-├── 09_random_numbers.py
+├── demo.py
 └── README.md
 ```
 
