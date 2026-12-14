@@ -1,0 +1,12 @@
+import numpy as np
+A=np.array([10,20,30,40])
+print(A.ndim)
+print(A)
+print(np.zeros((4,4)))
+print(np.ones((4,4)))
+print(np.full((4,4),10))
+print(np.arange(1,10,2))
+print(np.linspace(1,10,5))
+print(np.eye(3))
+print(np.random.rand(2,3))
+print(np.random.randint(1,10,size=5))
