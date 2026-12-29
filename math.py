@@ -59,14 +59,50 @@
 # plt.show()
 
 
+# import matplotlib.pyplot as plt
+# slices=[50,20,15]
+# dept=['Sales','HR','Account']
+# cols=['r','y','b']
+# exp=[0,0.2,0.3]
+# plt.pie(slices,labels=dept,colors=cols,startangle=90,explode=exp,shadow=True,autopct='%1f%%')
+# plt.title("KVS")
+# plt.legend()
+# plt.show()
+
+
+# import matplotlib.pyplot as pl
+# x=range(5)
+# y=[20.5,30,28,40,50]
+# pl.xticks([0,1,2,3,4])
+# pl.bar(x,y,width=0.25)
+# pl.show()
+
+
+# import matplotlib.pyplot as plt
+# age=[13,14,25,36,67,38,19]
+# years=[0,10,20,30,40,50,60]
+# plt.hist(age,bins=years,color='b',histtype='barstacked',edgecolor='red',rwidth=.6)
+# plt.xlabel("EMP AGE")
+# plt.ylabel("EMP YEARS")
+# plt.title("KVS")
+# plt.legend()
+# plt.show()
+
+# import matplotlib.pyplot as plt
+# a=[2,3,4,6,8]
+# b=[5,7,8,9,11]
+# c=[6,9,10,12,15]
+# data=[a,b,c]
+# plt.boxplot(data, tick_labels=['series1','series2','series3'],patch_artist=True,notch=True)
+# plt.show()  
+
 import matplotlib.pyplot as plt
-slices=[50,20,15]
-dept=['Sales','HR','Account']
-cols=['r','y','b']
-exp=[0,0.2,0.3]
-plt.pie(slices,labels=dept,colors=cols,startangle=90,explode=exp,shadow=True,autopct='%1f%%')
-plt.title("KVS")
-plt.legend()
+x=[25,24,23,16,29,36,48]
+y=[4,6,10,14,9,7,4]
+plt.scatter(x,y,color='r',marker='*')
+plt.xlabel("AGE")
+plt.ylabel("NO OF EMP")
 plt.show()
+
 
 
