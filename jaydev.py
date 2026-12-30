@@ -50,25 +50,51 @@ import numpy as np
 # print(np.argmax(a))
 # print(np.argmin(a))
 
+# a=np.array([10,20,30,40])
+# b=np.array([50,60,70,80])
+# c=np.array([[1,2],
+#             [4,5]])
+# # c = np.array([[1,2],
+# #               [4,5]])
 
-a=np.array([10,20,30,40])
-b=np.array([50,60,70,80])
-c=np.array([[1,2],
-            [4,5]])
-# c = np.array([[1,2],
-#               [4,5]])
+# print("Concate:",np.concatenate((a,b)))
 
-print("Concate:",np.concatenate((a,b)))
+# print("hstack function:",np.hstack((a,b)))
+# print("vstack function:",np.vstack((a,b)))
+# print("split function:",np.split(b,2))
+# print("Matrix:",np.dot(a,b))
+# print(c)
+# print("Transport:\n",c.T)
 
-print("hstack function:",np.hstack((a,b)))
-print("vstack function:",np.vstack((a,b)))
-print("split function:",np.split(b,2))
-print("Matrix:",np.dot(a,b))
-print(c)
-print("Transport:\n",c.T)
+# print("Matrix:", c)
+# print("Shape:", c.shape)
+# print("Determinant:", np.linalg.det(c))
 
-print("Matrix:", c)
-print("Shape:", c.shape)
-print("Determinant:", np.linalg.det(c))
+# print("Inverse:",np.linalg.inv(c))
 
-print("Inverse:",np.linalg.inv(c))
+
+
+a=np.array([1,2,3])
+b=10
+print(a+b)
+np.save("data.xmla",a)
+np.load("data.xmla.npy")
+np.savetxt("demo.txt",a)
+np.loadtxt("demo.txt")
+np.savetxt("demo.csv",a)
+A=np.array([1,2,3,np.nan,4,5])
+print(np.isnan(A))
+print(np.mean(A))
+print(np.nanmean(A))
+
+B=np.array([10,20,30,np.nan,40,50])
+print(np.nan_to_num(B,nan=60))
+C=np.nanmean(B)
+B[np.isnan(B)]=C
+print(B)
+
+
+
+
+
+
