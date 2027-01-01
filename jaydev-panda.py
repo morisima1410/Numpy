@@ -21,8 +21,12 @@ print(df1)
 df3=pd.concat([df,df1],axis=0/1)
 print("Two DataFrame Are Join: \n",df3)
 print("COUNT OF MISS VALUE:\n",df3.isna().sum())
-
-
-print(df3.dropna())
+# print(df3.dropna())
 print(df3.fillna(0))
 
+df4=pd.merge(df,df1,how='inner',left_on='Age',right_on='A')
+print("MERGE DATAFRAME:\n",df4)
+
+
+df5=df1.join(df,how='inner')
+print("JOIN DATAFRAME:\n",df5)
